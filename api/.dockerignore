@@ -1,0 +1,36 @@
+# Vendors
+vendor/
+composer.lock
+composer.phar
+
+# Cache & logs
+var/cache/
+var/log/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+*.swp
+*.swo
+
+# Git
+.git
+.gitignore
+.github
+.gitlab
+
+# Docker
+Dockerfile
+docker-compose*
+
+# Environment files
+.env
+.env.local
+.env.prod.local
+.env.test.local
+.env.*.backup
+
+# Symfony
+public/bundles/
